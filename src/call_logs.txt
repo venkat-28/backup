@@ -1,0 +1,524 @@
+[
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:00",
+        "timestamp": "16:40 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.209",
+        "duration": "00:00:00",
+        "timestamp": "16:40 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "16:40 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:00",
+        "timestamp": "16:42 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.209",
+        "duration": "00:00:00",
+        "timestamp": "16:42 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "16:42 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:00",
+        "timestamp": "16:49 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.209",
+        "duration": "00:00:00",
+        "timestamp": "16:49 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "16:49 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:00",
+        "timestamp": "16:57 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.209",
+        "duration": "00:00:00",
+        "timestamp": "16:57 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "16:57 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:00",
+        "timestamp": "16:58 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.209",
+        "duration": "00:00:00",
+        "timestamp": "16:58 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "16:58 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:00",
+        "timestamp": "17:04 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.209",
+        "duration": "00:00:00",
+        "timestamp": "17:04 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "17:04 May-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.97.205",
+        "duration": "00:00:00",
+        "timestamp": "10:18 May-13",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.23.205",
+        "duration": "00:00:00",
+        "timestamp": "10:18 May-13",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.209",
+        "duration": "00:00:00",
+        "timestamp": "10:18 May-13",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "10:18 May-13",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:00",
+        "timestamp": "12:38 May-13",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.209",
+        "duration": "00:00:00",
+        "timestamp": "12:38 May-13",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "12:38 May-13",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:10.10.1.131",
+        "duration": "00:00:00",
+        "timestamp": "17:06 May-20",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.209",
+        "duration": "00:00:00",
+        "timestamp": "17:06 May-20",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.87",
+        "duration": "00:00:00",
+        "timestamp": "17:06 May-20",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "17:06 May-20",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.209",
+        "duration": "00:00:00",
+        "timestamp": "17:07 May-20",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.59.205",
+        "duration": "00:00:00",
+        "timestamp": "17:07 May-20",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.14.205",
+        "duration": "00:00:00",
+        "timestamp": "17:07 May-20",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "17:07 May-20",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:16",
+        "timestamp": "17:09 May-20",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:07",
+        "timestamp": "17:10 May-20",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "17:10 May-20",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "17:11 May-20",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "17:11 May-20",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "11:34 May-22",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "11:34 May-22",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:01:18",
+        "timestamp": "11:35 May-22",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@10.10.10.100",
+        "duration": "00:00:00",
+        "timestamp": "17:36 Oct-22",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@10.10.10.100",
+        "duration": "00:02:22",
+        "timestamp": "17:38 Oct-22",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@10.10.10.100",
+        "duration": "00:00:00",
+        "timestamp": "10:31 Oct-23",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@10.10.10.100",
+        "duration": "00:02:25",
+        "timestamp": "10:35 Oct-23",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@10.10.10.100",
+        "duration": "00:02:15",
+        "timestamp": "10:40 Oct-23",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@10.10.10.100",
+        "duration": "00:14:22",
+        "timestamp": "10:51 Oct-23",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.218",
+        "duration": "00:00:00",
+        "timestamp": "10:46 Nov-04",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.205",
+        "duration": "00:00:00",
+        "timestamp": "22:03 Mar-10",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.205",
+        "duration": "00:00:05",
+        "timestamp": "22:05 Mar-10",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.205",
+        "duration": "00:00:05",
+        "timestamp": "22:05 Mar-10",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.205",
+        "duration": "00:01:32",
+        "timestamp": "22:06 Mar-10",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.205",
+        "duration": "00:00:00",
+        "timestamp": "15:13 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.205",
+        "duration": "00:00:00",
+        "timestamp": "15:14 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.205",
+        "duration": "00:00:00",
+        "timestamp": "15:16 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.227",
+        "duration": "00:00:00",
+        "timestamp": "15:18 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.205",
+        "duration": "00:00:00",
+        "timestamp": "15:43 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.97",
+        "duration": "00:00:00",
+        "timestamp": "15:57 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.97",
+        "duration": "00:00:54",
+        "timestamp": "15:57 Mar-11",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.97",
+        "duration": "00:00:00",
+        "timestamp": "15:59 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.97",
+        "duration": "00:01:04",
+        "timestamp": "15:59 Mar-11",
+        "type": "Incoming"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:27",
+        "timestamp": "16:06 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.227",
+        "duration": "00:01:08",
+        "timestamp": "21:03 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.227",
+        "duration": "00:03:21",
+        "timestamp": "21:09 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.227",
+        "duration": "00:00:04",
+        "timestamp": "21:13 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.227",
+        "duration": "00:00:00",
+        "timestamp": "21:13 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.227",
+        "duration": "00:00:42",
+        "timestamp": "21:13 Mar-11",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.227",
+        "duration": "00:00:32",
+        "timestamp": "19:06 Mar-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.227",
+        "duration": "00:02:05",
+        "timestamp": "19:11 Mar-12",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:43",
+        "timestamp": "12:37 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:37",
+        "timestamp": "12:38 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:43",
+        "timestamp": "12:41 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:25",
+        "timestamp": "12:54 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:24",
+        "timestamp": "13:01 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:17",
+        "timestamp": "13:02 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:01:41",
+        "timestamp": "13:04 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:20",
+        "timestamp": "15:11 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:23",
+        "timestamp": "15:12 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:03",
+        "timestamp": "15:12 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:00",
+        "timestamp": "15:14 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:13",
+        "timestamp": "15:49 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:00",
+        "timestamp": "15:54 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:06",
+        "timestamp": "15:54 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:00",
+        "timestamp": "16:03 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:02",
+        "timestamp": "16:03 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:32",
+        "timestamp": "16:03 Apr-15",
+        "type": "Outgoing"
+    },
+    {
+        "Call ID": "sip:user@192.168.1.216",
+        "duration": "00:00:03",
+        "timestamp": "16:04 Apr-15",
+        "type": "Outgoing"
+    }
+]

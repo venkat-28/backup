@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/ChatListForm.ui.qml</file>
+        <file>accountpreferences.cpp</file>
+        <file>accountpreferences.h</file>
+        <file>accountpreferences.ui</file>
+        <file>linphonewindow.cpp</file>
+        <file>linphonewindow.h</file>
+        <file>linphonewindow.ui</file>
+        <file>numpad.cpp</file>
+        <file>numpad.h</file>
+        <file>numpad.ui</file>
+        <file>resources.qrc</file>
+        <file>ui_incoming.cpp</file>
+        <file>ui_incoming.h</file>
+        <file>ui_incoming.ui</file>
+    </qresource>
+</RCC>

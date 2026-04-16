@@ -1,0 +1,58 @@
+{
+	"contacts" : 
+	[
+		{
+			"address" : "sip:user@192.168.31.98",
+			"index" : 0,
+			"name" : "ccu"
+		},
+		{
+			"address" : "sip:user@10.10.10.200",
+			"index" : 1,
+			"name" : "sr"
+		},
+		{
+			"address" : "sip:user@10.10.20.100",
+			"index" : 2,
+			"name" : "fcr1"
+		},
+		{
+			"address" : "sip:user@10.10.30.100",
+			"index" : 3,
+			"name" : "fcr2"
+		},
+		{
+			"address" : "sip:user@10.10.40.100",
+			"index" : 4,
+			"name" : "gun1"
+		},
+		{
+			"address" : "sip:user@10.10.50.100",
+			"index" : 5,
+			"name" : "gun2"
+		},
+		{
+			"address" : "sip:user@10.10.60.100",
+			"index" : 6,
+			"name" : "gun3"
+		},
+		{
+			"address" : "sip:user@",
+			"index" : 7,
+			"name" : "gun4"
+		}
+	],
+	"current_user" : 
+	{
+		"identity" : "sip:user@192.168.31.98",
+		"name" : "CCU",
+		"sip_address" : "sip:192.168.31.98"
+	},
+	"default_host" : 
+	{
+		"host" : "sip:user@10.",
+		"host_server" : "sip:10.10.",
+		"present_host" : "sip:user@10.10."
+	},
+	"password" : "1234"
+}

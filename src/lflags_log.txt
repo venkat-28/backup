@@ -1,0 +1,2 @@
+LFLAGS        =  --sysroot=/home/user/ti-processor-sdk-linux-am57xx-evm-09_02_00_133/linux-devkit/sysroots/armv7at2hf-neon-oe-linux-gnueabi --sysroot=/home/user/ti-processor-sdk-linux-am57xx-evm-09_02_00_133/linux-devkit/sysroots/armv7at2hf-neon-oe-linux-gnueabi --sysroot=/home/user/ti-processor-sdk-linux-am57xx-evm-09_02_00_133/linux-devkit/sysroots/armv7at2hf-neon-oe-linux-gnueabi -Wl,-O1
+	$(LINK) $(LFLAGS) -o $(TARGET) $(OBJECTS) $(OBJCOMP) $(LIBS)

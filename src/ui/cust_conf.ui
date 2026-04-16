@@ -1,0 +1,773 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>cust_conf</class>
+ <widget class="QDialog" name="cust_conf">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1024</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QPushButton" name="ok">
+   <property name="geometry">
+    <rect>
+     <x>703</x>
+     <y>542</y>
+     <width>89</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+            font-size: 14px;
+        }</string>
+   </property>
+   <property name="text">
+    <string>OK</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="cancel">
+   <property name="geometry">
+    <rect>
+     <x>803</x>
+     <y>542</y>
+     <width>89</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+            background-color: grey;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+</string>
+   </property>
+   <property name="text">
+    <string>Cancel</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="addMore">
+   <property name="geometry">
+    <rect>
+     <x>734</x>
+     <y>177</y>
+     <width>89</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+            font-size: 14px;
+        }</string>
+   </property>
+   <property name="text">
+    <string>Add More</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>162</x>
+     <y>168</y>
+     <width>231</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Ubuntu</family>
+     <pointsize>18</pointsize>
+     <weight>75</weight>
+     <italic>false</italic>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 75 bold 18pt &quot;Ubuntu&quot;;</string>
+   </property>
+   <property name="text">
+    <string>SELF FLIGHT</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>666</x>
+     <y>125</y>
+     <width>201</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Ubuntu</family>
+     <pointsize>18</pointsize>
+     <weight>75</weight>
+     <italic>false</italic>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font: 75 bold 18pt &quot;Ubuntu&quot;;</string>
+   </property>
+   <property name="text">
+    <string>OTHER FLIGHT</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="Line" name="line">
+   <property name="geometry">
+    <rect>
+     <x>511</x>
+     <y>169</y>
+     <width>20</width>
+     <height>341</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Vertical</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>-20</y>
+     <width>1031</width>
+     <height>111</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(0, 32, 63);</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>284</x>
+      <y>41</y>
+      <width>491</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Ubuntu</family>
+      <pointsize>22</pointsize>
+      <weight>75</weight>
+      <italic>false</italic>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(255, 255, 255);
+font: 75 bold 22pt &quot;Ubuntu&quot;;</string>
+    </property>
+    <property name="text">
+     <string>Editing </string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QWidget" name="gridLayoutWidget_2">
+   <property name="geometry">
+    <rect>
+     <x>38</x>
+     <y>220</y>
+     <width>501</width>
+     <height>271</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout_2">
+    <item row="1" column="0">
+     <widget class="QCheckBox" name="fcr1">
+      <property name="font">
+       <font>
+        <family>Times New Roman</family>
+        <pointsize>14</pointsize>
+        <weight>8</weight>
+        <italic>false</italic>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QCheckBox {
+    padding-left: 25px;
+	font: 63 14pt &quot;Times New Roman&quot;;
+}
+
+QCheckBox::indicator:checked {
+	image: url(:/image/checkbox-svgrepo-com.svg);
+    width: 20px;
+    height: 20px;
+}
+
+QCheckBox::indicator:unchecked {
+	image: url(:/image/checkbox-unchecked-svgrepo-com.svg);
+    width: 18px;
+    height: 18px;
+}
+</string>
+      </property>
+      <property name="text">
+       <string>FCR1 (3)</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QCheckBox" name="fcr2">
+      <property name="font">
+       <font>
+        <family>Times New Roman</family>
+        <pointsize>14</pointsize>
+        <weight>8</weight>
+        <italic>false</italic>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QCheckBox {
+    padding-left: 25px;
+	font: 63 14pt &quot;Times New Roman&quot;;
+}
+
+QCheckBox::indicator:checked {
+	image: url(:/image/checkbox-svgrepo-com.svg);
+    width: 20px;
+    height: 20px;
+}
+
+QCheckBox::indicator:unchecked {
+	image: url(:/image/checkbox-unchecked-svgrepo-com.svg);
+    width: 18px;
+    height: 18px;
+}
+</string>
+      </property>
+      <property name="text">
+       <string>FCR2 (4)</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="0">
+     <widget class="QCheckBox" name="gun1">
+      <property name="font">
+       <font>
+        <family>Times New Roman</family>
+        <pointsize>14</pointsize>
+        <weight>8</weight>
+        <italic>false</italic>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QCheckBox {
+    padding-left: 25px;
+	font: 63 14pt &quot;Times New Roman&quot;;
+}
+
+QCheckBox::indicator:checked {
+	image: url(:/image/checkbox-svgrepo-com.svg);
+    width: 20px;
+    height: 20px;
+}
+
+QCheckBox::indicator:unchecked {
+	image: url(:/image/checkbox-unchecked-svgrepo-com.svg);
+    width: 18px;
+    height: 18px;
+}
+</string>
+      </property>
+      <property name="text">
+       <string>GUN1 (5)</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QCheckBox" name="sr">
+      <property name="font">
+       <font>
+        <family>Times New Roman</family>
+        <pointsize>14</pointsize>
+        <weight>8</weight>
+        <italic>false</italic>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QCheckBox {
+    padding-left: 25px;
+	font: 63 14pt &quot;Times New Roman&quot;;
+}
+
+QCheckBox::indicator:checked {
+	image: url(:/image/checkbox-svgrepo-com.svg);
+    width: 20px;
+    height: 20px;
+}
+
+QCheckBox::indicator:unchecked {
+	image: url(:/image/checkbox-unchecked-svgrepo-com.svg);
+    width: 18px;
+    height: 18px;
+}
+</string>
+      </property>
+      <property name="text">
+       <string>SR (2)</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="0">
+     <widget class="QCheckBox" name="ccu">
+      <property name="font">
+       <font>
+        <family>Times New Roman</family>
+        <pointsize>14</pointsize>
+        <weight>8</weight>
+        <italic>false</italic>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QCheckBox {
+    padding-left: 25px;
+	font: 63 14pt &quot;Times New Roman&quot;;
+}
+
+QCheckBox::indicator:checked {
+	image: url(:/image/checkbox-svgrepo-com.svg);
+    width: 20px;
+    height: 20px;
+}
+
+QCheckBox::indicator:unchecked {
+	image: url(:/image/checkbox-unchecked-svgrepo-com.svg);
+    width: 18px;
+    height: 18px;
+}
+</string>
+      </property>
+      <property name="text">
+       <string>CCU (1)</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="1">
+     <widget class="QCheckBox" name="gun2">
+      <property name="font">
+       <font>
+        <family>Times New Roman</family>
+        <pointsize>14</pointsize>
+        <weight>8</weight>
+        <italic>false</italic>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QCheckBox {
+    padding-left: 25px;
+	font: 63 14pt &quot;Times New Roman&quot;;
+}
+
+QCheckBox::indicator:checked {
+	image: url(:/image/checkbox-svgrepo-com.svg);
+    width: 20px;
+    height: 20px;
+}
+
+QCheckBox::indicator:unchecked {
+	image: url(:/image/checkbox-unchecked-svgrepo-com.svg);
+    width: 18px;
+    height: 18px;
+}
+</string>
+      </property>
+      <property name="text">
+       <string>GUN2 (6) </string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="0">
+     <widget class="QCheckBox" name="gun3">
+      <property name="font">
+       <font>
+        <family>Times New Roman</family>
+        <pointsize>14</pointsize>
+        <weight>8</weight>
+        <italic>false</italic>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QCheckBox {
+    padding-left: 25px;
+	font: 63 14pt &quot;Times New Roman&quot;;
+}
+
+QCheckBox::indicator:checked {
+	image: url(:/image/checkbox-svgrepo-com.svg);
+    width: 20px;
+    height: 20px;
+}
+
+QCheckBox::indicator:unchecked {
+	image: url(:/image/checkbox-unchecked-svgrepo-com.svg);
+    width: 18px;
+    height: 18px;
+}
+</string>
+      </property>
+      <property name="text">
+       <string>GUN3 (7) </string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="1">
+     <widget class="QCheckBox" name="gun4">
+      <property name="font">
+       <font>
+        <family>Times New Roman</family>
+        <pointsize>14</pointsize>
+        <weight>8</weight>
+        <italic>false</italic>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QCheckBox {
+    padding-left: 25px;
+	font: 63 14pt &quot;Times New Roman&quot;;
+}
+
+QCheckBox::indicator:checked {
+	image: url(:/image/checkbox-svgrepo-com.svg);
+    width: 20px;
+    height: 20px;
+}
+
+QCheckBox::indicator:unchecked {
+	image: url(:/image/checkbox-unchecked-svgrepo-com.svg);
+    width: 18px;
+    height: 18px;
+}
+</string>
+      </property>
+      <property name="text">
+       <string>GUN4 (8)</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QScrollArea" name="scrollArea">
+   <property name="geometry">
+    <rect>
+     <x>600</x>
+     <y>210</y>
+     <width>351</width>
+     <height>301</height>
+    </rect>
+   </property>
+   <property name="widgetResizable">
+    <bool>true</bool>
+   </property>
+   <widget class="QWidget" name="scrollAreaWidgetContents">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>349</width>
+      <height>299</height>
+     </rect>
+    </property>
+    <widget class="QWidget" name="widget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>461</width>
+       <height>301</height>
+      </rect>
+     </property>
+     <widget class="QWidget" name="verticalLayoutWidget">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>341</width>
+        <height>301</height>
+       </rect>
+      </property>
+      <layout class="QVBoxLayout" name="layout2">
+       <item>
+        <layout class="QHBoxLayout" name="layout1">
+         <property name="sizeConstraint">
+          <enum>QLayout::SetDefaultConstraint</enum>
+         </property>
+         <item>
+          <widget class="QCheckBox" name="flightID">
+           <property name="styleSheet">
+            <string notr="true">QCheckBox {
+    padding-right: 18px;
+	font: 63 14pt &quot;Times New Roman&quot;;
+}
+
+QCheckBox::indicator:checked {
+	image: url(:/image/checkbox-svgrepo-com.svg);
+    width: 20px;
+    height: 20px;
+}
+
+QCheckBox::indicator:unchecked {
+	image: url(:/image/checkbox-unchecked-svgrepo-com.svg);
+    width: 18px;
+    height: 18px;
+}
+</string>
+           </property>
+           <property name="text">
+            <string>Flight ID</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLineEdit" name="ledit1">
+           <property name="styleSheet">
+            <string notr="true"/>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="edit1">
+           <property name="styleSheet">
+            <string notr="true">QPushButton{
+border:none;
+}</string>
+           </property>
+           <property name="text">
+            <string/>
+           </property>
+           <property name="icon">
+            <iconset resource="images.qrc">
+             <normaloff>:/image/icons8-edit-24.png</normaloff>:/image/icons8-edit-24.png</iconset>
+           </property>
+           <property name="iconSize">
+            <size>
+             <width>40</width>
+             <height>40</height>
+            </size>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QComboBox" name="combo1">
+           <property name="styleSheet">
+            <string notr="true">                            QComboBox {
+                                    font-family: Arial;
+                                     font-weight:bold;
+                                    font-size: 14px;
+                                    color: #333333;
+                                }
+
+                                QComboBox QAbstractItemView::item {
+                                    font-family: Arial;
+                                    font-weight:bold;
+                                    font-size: 14px;
+                                    color: #333333;
+                                }
+      </string>
+           </property>
+           <item>
+            <property name="text">
+             <string>CCU</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string>SR</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string>FCR1</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string>FCR2</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string>GUN1</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string>GUN2</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string>GUN3</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string>GUN4</string>
+            </property>
+           </item>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QFrame" name="frame_2">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>74</y>
+     <width>471</width>
+     <height>91</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border-radius:8px;
+background-color: rgb(192, 191, 188);</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QPushButton" name="setname_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>260</x>
+      <y>53</y>
+      <width>89</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+            font-size: 14px;
+        }</string>
+    </property>
+    <property name="text">
+     <string>Set</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_4">
+    <property name="geometry">
+     <rect>
+      <x>15</x>
+      <y>11</y>
+      <width>181</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 bold 12pt &quot;Ubuntu&quot;;</string>
+    </property>
+    <property name="text">
+     <string>Contact Name :</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="contact_name_lineEdit">
+    <property name="geometry">
+     <rect>
+      <x>201</x>
+      <y>12</y>
+      <width>191</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(255, 255, 255);</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="editButton_contact_name">
+    <property name="geometry">
+     <rect>
+      <x>394</x>
+      <y>13</y>
+      <width>37</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+border:none;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="icon">
+     <iconset resource="images.qrc">
+      <normaloff>:/image/icons8-edit-24.png</normaloff>:/image/icons8-edit-24.png</iconset>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>40</width>
+      <height>40</height>
+     </size>
+    </property>
+   </widget>
+  </widget>
+  <zorder>frame_2</zorder>
+  <zorder>scrollArea</zorder>
+  <zorder>ok</zorder>
+  <zorder>cancel</zorder>
+  <zorder>addMore</zorder>
+  <zorder>label_2</zorder>
+  <zorder>label_3</zorder>
+  <zorder>frame</zorder>
+  <zorder>gridLayoutWidget_2</zorder>
+  <zorder>line</zorder>
+ </widget>
+ <resources>
+  <include location="images.qrc"/>
+ </resources>
+ <connections/>
+</ui>

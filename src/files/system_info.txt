@@ -1,0 +1,34 @@
+=== OS & Kernel ===
+$(cat /etc/os-release)
+$(uname -a)
+
+=== Compilers ===
+$(gcc --version)
+$(g++ --version)
+$(cmake --version)
+
+=== Qt ===
+$(qmake --version)
+
+=== Python ===
+$(python3 --version)
+
+=== TI SDK ===
+$(ls -la ~/ti-processor-sdk-linux-am57xx-evm-09_02_00_133/ | head -5)
+$(arm-oe-linux-gnueabi-gcc --version)
+
+=== Libraries ===
+$(pkg-config --modversion jsoncpp 2>/dev/null)
+$(openssl version)
+$(sqlite3 --version)
+
+=== System Resources ===
+$(lscpu)
+$(free -h)
+$(df -h)
+
+=== Build Paths ===
+Linphone SDK: $(ls ~/venkat/linphone-sdk-5.4.4/)
+Application: $(ls ~/venkat/src_current_release/arm_working_source_code/src/)
+Rootfs: $(ls /media/user/rootfs/usr/local/lib/ | grep linphone | head -5)
+

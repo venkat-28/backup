@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/5978334_call_corona_coronavirus_message_phone_icon.svg</file>
+        <file>image/about.psd</file>
+        <file>image/answer.svg</file>
+        <file>image/call.svg</file>
+        <file>image/clear.png</file>
+        <file>image/conference.svg</file>
+        <file>image/hangup.svg</file>
+        <file>image/icons.ai</file>
+        <file>image/phone.svg</file>
+        <file>image/call.png</file>
+        <file>image/contact-book.png</file>
+        <file>image/keypad.png</file>
+        <file>image/incoming.png</file>
+        <file>image/outgoing.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,80 @@
+{
+	"contacts" : 
+	[
+		{
+			"address" : "sip:user@192.168.1.205",
+			"index" : 0,
+			"name" : "ccu"
+		},
+		{
+			"address" : "sip:user@192.168.1.131",
+			"index" : 1,
+			"name" : "sr"
+		},
+		{
+			"address" : "sip:user@192.168.1.218",
+			"index" : 2,
+			"name" : "fcr1"
+		},
+		{
+			"address" : "sip:user@192.168.1.216",
+			"index" : 3,
+			"name" : "fcr2"
+		},
+		{
+			"address" : "sip:user@192.168.1.179",
+			"index" : 4,
+			"name" : "gun1"
+		},
+		{
+			"address" : "sip:user@192.168.1.89",
+			"index" : 5,
+			"name" : "gun2"
+		},
+		{
+			"address" : "sip:user@192.168.1.209",
+			"index" : 6,
+			"name" : "gun3"
+		},
+		{
+			"address" : "sip:user@192.168.1.100",
+			"index" : 7,
+			"name" : "gun4"
+		}
+	],
+	"current_user" : 
+	{
+		"identity" : "sip:user@192.168.1.131",
+		"name" : "SR",
+		"sip_address" : "sip:192.168.1.131"
+	},
+	"cust_conf1" : 
+	[
+		"sip:user@192.168.1.205"
+	],
+	"cust_conf15" : 
+	[
+		"sip:user@192.168.1.205",
+		"sip:user@192.168.1.218"
+	],
+	"cust_conf3" : 
+	[
+		"sip:user@192.168.1.205",
+		"sip:user@192.168.1.218"
+	],
+	"cust_conf9" : null,
+	"default_host" : 
+	{
+		"host" : "sip:user@192.",
+		"host_server" : "sip:192.168.",
+		"present_host" : "sip:user@192.168."
+	},
+	"flight_peers_1" : 
+	[
+		"168.2"
+	],
+	"flight_peers_15" : null,
+	"flight_peers_3" : null,
+	"flight_peers_9" : null,
+	"password" : "1234"
+}

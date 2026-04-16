@@ -1,0 +1,46 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/5978334_call_corona_coronavirus_message_phone_icon.svg</file>
+        <file>image/about.psd</file>
+        <file>image/answer.svg</file>
+        <file>image/call.png</file>
+        <file>image/call.svg</file>
+        <file>image/clear.png</file>
+        <file>image/conference.svg</file>
+        <file>image/contact-book.png</file>
+        <file>image/hangup.svg</file>
+        <file>image/icons.ai</file>
+        <file>image/incoming.png</file>
+        <file>image/keypad.png</file>
+        <file>image/outgoing.png</file>
+        <file>image/phone.svg</file>
+        <file>image/iconizer-settings_advanced_custom(2).svg</file>
+        <file>image/iconizer-dialpad_custom(2).svg</file>
+        <file>image/iconizer-iconizer-contact_custom(1).png</file>
+        <file>image/iconizer-settings_advanced_custom(3).svg</file>
+        <file>image/iconizer-call-history-svgrepo-com.png</file>
+        <file>image/out.svg</file>
+        <file>image/terminated.svg</file>
+        <file>image/iconizer-close-x-svgrepo-com.svg</file>
+        <file>image/incoming.svg</file>
+        <file>image/term.svg</file>
+        <file>image/iconizer-call-history-svgrepo-com(1).png</file>
+        <file>image/iconizer-iconizer-dialpad_custom(2).svg</file>
+        <file>image/iconizer-iconizer-iconizer-contact_custom(1).png</file>
+        <file>image/iconizer-iconizer-settings_advanced_custom(3).svg</file>
+        <file>image/iconizer-call-history-svgrepo-com(1)(1).svg</file>
+        <file>image/iconizer-call-history-svgrepo-com(1)(1).png</file>
+        <file>image/iconizer-iconizer-iconizer-settings_advanced_custom(3).svg</file>
+        <file>image/checkbox-checked-svgrepo-com.svg</file>
+        <file>image/checkbox-unchecked-svgrepo-com.svg</file>
+        <file>image/checkbox-checked-svgrepo-com(1).svg</file>
+        <file>image/checkbox-checked-svgrepo-com(2).svg</file>
+        <file>image/checkbox-svgrepo-com.svg</file>
+        <file>image/checkbox-unchecked-svgrepo-com(2).svg</file>
+        <file>image/checkbox-indeterminate-svgrepo-com.svg</file>
+        <file>image/accept-call-icon.svg</file>
+        <file>image/end-call-icon.svg</file>
+        <file>image/accept-call-icon.png</file>
+        <file>image/end-call-icon.png</file>
+    </qresource>
+</RCC>
